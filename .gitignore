@@ -1,0 +1,8 @@
+work/
+*.tmp
+*.log
+*.bak
+*.zip
+*.7z
+Thumbs.db
+desktop.ini
